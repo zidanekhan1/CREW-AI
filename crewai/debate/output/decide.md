@@ -1,0 +1,17 @@
+After carefully reviewing the arguments presented by both debaters, I have decided that the side opposing the motion: USA invading Vietnam, is more convincing. 
+
+The opponent of the motion presented several compelling arguments that effectively challenged the justifications for the invasion of Vietnam. Firstly, they argued that the Domino Theory, which was a central justification for the invasion, has been widely discredited as a flawed and simplistic concept. This is a crucial point, as it suggests that the underlying rationale for the invasion was based on an exaggerated and unrealistic assessment of the potential consequences of a communist takeover in Vietnam.
+
+Furthermore, the opponent highlighted the corrupt and authoritarian nature of the government of South Vietnam, which the United States supported. This undermines the claim that the United States was defending democracy and freedom in Vietnam, and instead suggests that the US was propping up a regime that was fundamentally undemocratic and repressive.
+
+The opponent also raised important questions about the Gulf of Tonkin incident, which was cited as a justification for the invasion. By highlighting the disputed nature of this event, the opponent effectively challenged the claim that the United States had a clear casus belli for military action.
+
+In addition, the opponent argued that the invasion of Vietnam was a clear violation of international law and the principles of national sovereignty. This is a critical point, as it suggests that the United States' actions were not only morally questionable but also illegal under international law.
+
+The opponent also presented a compelling case regarding the human cost of the invasion, with estimates suggesting that up to 3 million Vietnamese people were killed or injured, and millions more displaced. The war also had a profound impact on American society, with tens of thousands of American soldiers killed or wounded, and widespread protests and social unrest at home.
+
+In contrast, the supporter of the motion relied heavily on a simplistic and discredited understanding of the Domino Theory, and failed to adequately address the complexities of Southeast Asian politics. They also failed to provide a convincing response to the opponent's arguments regarding the corrupt nature of the South Vietnamese government, the disputed Gulf of Tonkin incident, and the violation of international law.
+
+Overall, while the supporter of the motion presented some arguments in favor of the invasion, they were ultimately unconvincing in the face of the opponent's compelling counterarguments. The opponent's arguments effectively challenged the justifications for the invasion, highlighted the flaws in the US's decision-making process, and presented a convincing case regarding the devastating human and social consequences of the war.
+
+Therefore, based on the arguments presented, I conclude that the side opposing the motion: USA invading Vietnam, is more convincing. The United States' decision to invade Vietnam was a catastrophic mistake that resulted in unimaginable human suffering, destabilized the region, and ultimately failed to achieve its intended objectives.
